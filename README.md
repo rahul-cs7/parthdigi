@@ -32,3 +32,4 @@ Open the local URL printed by Vite. Run `npm test` to check the algorithms and `
 The on-screen Methodology tab describes the processing and evaluation procedure. The bundled image credit is in public/sample-credit.txt.
 
 For an offline demonstration, run `npm run standalone` and open **Radiograph Lab.html** in a browser. This file includes React, the sample image and its credit.
+# parthdigi
